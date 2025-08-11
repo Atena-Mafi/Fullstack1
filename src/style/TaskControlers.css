@@ -1,0 +1,181 @@
+.task-controler{
+ min-height: 40px;
+ width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+ .icons-box{
+min-height: 40px;
+min-width: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: row;
+
+gap: 5px;
+} 
+
+.icons-box .bi-list-task{
+color: #9FA6AC !important;
+    font-size: 18px;
+   display : inline-block !important;
+} 
+
+
+
+.icons-box .bi-list-task:hover{
+color:#7E4AF1 !important;
+} 
+
+
+
+
+.icons-box .bi-grid{
+color: #9FA6AC !important;
+ 
+    font-size: 18px;
+   display : inline-block !important;
+} 
+
+
+
+
+.icons-box .bi-grid:hover{
+color:#7E4AF1 !important;
+ 
+ 
+} 
+
+
+
+#dropdown-basic-button{
+  width:160px ;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #EFF6F9;
+    color: #9FA6AC;
+    border:none !important;
+    outline: none !important;
+}
+
+.dropdown-menu{
+    padding: 0;
+    line-height: 16px;
+    background-color: #EFF6F9;
+      box-shadow: 0 10px 8px 0 rgba(0, 0, 0, 0.116), 0 8px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+  .item{
+color: #9FA6AC;
+
+  } 
+ .item:hover{
+
+    background-color: #1067D4;
+    color: white;
+ }
+
+ @media(max-width:768px) {
+
+.task-controler{
+ min-height: 30px;
+ width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+      flex-direction: row;
+      gap: 10px;
+      margin-left: 0;
+      
+          padding-left: 0;
+    padding-right: 0;
+    margin-bottom: 25px;
+}
+
+
+ .icons-box{
+min-height: 40px;
+min-width: 30px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: row;
+
+gap: 5px;
+} 
+
+.icons-box .bi-list-task{
+color: #9FA6AC !important;
+    font-size: 18px;
+   display : inline-block !important;
+} 
+
+
+
+.icons-box .bi-list-task:hover{
+color:#7E4AF1 !important;
+} 
+
+
+
+
+.icons-box .bi-grid{
+color: #9FA6AC !important;
+ 
+    font-size: 18px;
+   display : inline-block !important;
+} 
+
+
+
+
+.icons-box .bi-grid:hover{
+color:#7E4AF1 !important;
+ 
+ 
+} 
+
+
+
+#dropdown-basic-button{
+  width:110px ;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #EFF6F9;
+    color: #9FA6AC;
+    border:none;
+     font-size: 12px;
+}
+
+.dropdown-menu{
+    padding: 0;
+    line-height: 16px;
+    background-color: #EFF6F9;
+      box-shadow: 0 10px 8px 0 rgba(0, 0, 0, 0.116), 0 8px 20px 0 rgba(0, 0, 0, 0.19);
+       font-size: 12px;
+}
+
+
+  .item{
+color: #9FA6AC;
+
+  } 
+ .item:hover{
+
+    background-color: #1067D4;
+    color: white;
+ }
+
+
+
+ }

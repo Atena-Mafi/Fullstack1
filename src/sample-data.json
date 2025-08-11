@@ -1,0 +1,34 @@
+{
+ "tasks": [
+   
+   {
+    "_id": "234234232r234234234",
+    "title": "Complete Backend Homework",
+    "description": "Implement CRUD operations for directory and task collections",
+    "completed": false,
+    "important": true,
+    "deadline": "2024-10-20T00:00:00Z"
+  }
+
+,
+    {
+    "_id": "234234232r234234235",
+    "title": "Task1",
+    "description": "description",
+    "completed": false,
+    "important": true,
+    "deadline": "2024-10-20T00:00:00Z"
+  }
+,
+
+    {
+    "_id": "234234232r234234236",
+    "title": "Task2",
+    "description": "Implement CRUD operations for directory and task collections",
+    "completed": false,
+    "important": true,
+    "deadline": "2024-10-20T00:00:00Z"
+  }
+
+  ]
+}
